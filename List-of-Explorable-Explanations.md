@@ -20,11 +20,10 @@ They are listed in no particular order. Feel free to add any that are missing.
 | [How to Fold a Julia Fractal](http://acko.net/blog/how-to-fold-a-julia-fractal/) | Steven Wittens | January 5, 2013 | Algorithms | Interspersed
 | [To Infinity... And Beyond!](http://acko.net/blog/to-infinity-and-beyond/) | Steven Wittens | January 28, 2013 | Algorithms | Interspersed
 | [Animate Your Way To Glory](http://acko.net/blog/animate-your-way-to-glory/) | Steven Wittens | September 13, 2013 | Algorithms | Interspersed
-[A 3-D View of a Chart That Predicts
-The Economic Future: The Yield Curve](http://www.nytimes.com/interactive/2015/03/19/upshot/3d-yield-curve-economic-growth.html) | Gregor Aisch and Amanda Cox (for *The New York Times*) | March 18, 2015 | Data | Single-surface
- [The Life and Death of Metadata](http://lifeanddeathofdata.org/) | Yanni Loukissas | Unknown | Data | Single-surface
-[Visualizing Projections](http://shaunlebron.github.io/visualizing-projections/) | Shaun LeBron | March 2015 | Algorithms | Interspersed
- [Seeing Circles, Sines, and Signal](http://jackschaedler.github.io/circles-sines-signals/index.html) | Jack Schaedler | Feb/March 2015 | Algorithms | Multi-page
+| [A 3-D View of a Chart That Predicts The Economic Future: The Yield Curve](http://www.nytimes.com/interactive/2015/03/19/upshot/3d-yield-curve-economic-growth.html) | Gregor Aisch and Amanda Cox (for *The New York Times*) | March 18, 2015 | Data | Single-surface
+| [The Life and Death of Metadata](http://lifeanddeathofdata.org/) | Yanni Loukissas | Unknown | Data | Single-surface
+| [Visualizing Projections](http://shaunlebron.github.io/visualizing-projections/) | Shaun LeBron | March 2015 | Algorithms | Interspersed
+| [Seeing Circles, Sines, and Signals](http://jackschaedler.github.io/circles-sines-signals/index.html) | Jack Schaedler | Feb/March 2015 | Algorithms | Multi-page
  [Exploring Emergence](http://www.playfulinvention.com/emergence/index.html) | Mitchel Resnick and Brian Silverman  | February 4, 1996 | Algorithms | Multi-page
 
 ##Other Lists of Explorable Explanations
