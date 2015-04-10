@@ -21,6 +21,7 @@ They are listed in no particular order. Feel free to add any that are missing.
 | [To Infinity... And Beyond!](http://acko.net/blog/to-infinity-and-beyond/) | Steven Wittens | January 28, 2013 | Algorithms | Interspersed
 | [Animate Your Way To Glory](http://acko.net/blog/animate-your-way-to-glory/) | Steven Wittens | September 13, 2013 | Algorithms | Interspersed
  [The Life and Death of Metadata](http://lifeanddeathofdata.org/) | Yanni Loukissas | Unknown | Data | Single-surface
+[Visualizing Projections](http://shaunlebron.github.io/visualizing-projections/) | Shaun LeBron | March 2015 | Algorithms | Interspersed
  [Seeing Circles, Sines, and Signal](http://jackschaedler.github.io/circles-sines-signals/index.html) | Jack Schaedler | Feb/March 2015 | Algorithms | Multi-page
  [Exploring Emergence](http://www.playfulinvention.com/emergence/index.html) | Mitchel Resnick and Brian Silverman  | February 4, 1996 | Algorithms | Multi-page
 
